@@ -1,8 +1,13 @@
 name: Fit Cube Rankings
 
 on:
-  schedule:
-    - cron: '0 7 * * *' # 07:00 UTC (Iceland is UTC year-round)
+  # Nightly schedule PAUSED 2026-12-15 until further notice: results are no
+  # longer being logged at cube nights, so there is nothing new to fit. Note
+  # this also stops the nightly calendar republish (Dagatal page). Manual runs
+  # (`/rebuild`, or Actions → Fit Cube Rankings → Run workflow) still work.
+  # To resume, restore:
+  # schedule:
+  #   - cron: '0 7 * * *' # 07:00 UTC (Iceland is UTC year-round)
   workflow_dispatch:
     inputs:
       force:
